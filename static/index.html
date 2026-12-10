@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0b12">
+  <title>ASTRA — AI Chat</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✦</div><div><b>ASTRA</b><small>LOCAL AI WORKSPACE</small></div></div>
+      <button id="newChat" class="new-chat">＋ Новый чат</button>
+      <div class="side-label">СИСТЕМА</div>
+      <div class="status-card"><span id="statusDot" class="dot"></span><div><b id="statusText">Проверка...</b><small id="modelName">Qwen · локальный сервер</small></div></div>
+      <div class="side-bottom"><span class="mini-orb">✧</span><div><b>Твои данные — у тебя</b><small>Подключение к локальному API</small></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">ПЕРСОНАЛЬНЫЙ ИИ-АССИСТЕНТ</span><h1>Рабочее пространство</h1></div><button id="clearChat" class="icon-button" title="Очистить чат">⌫</button></header>
+      <section id="messages" class="messages">
+        <div class="welcome" id="welcome">
+          <div class="welcome-symbol">✦</div>
+          <p class="eyebrow">ASTRA / QWEN</p>
+          <h2>Добро пожаловать.</h2>
+          <p class="welcome-copy">Задай вопрос, придумай идею или начни новый проект. ASTRA подключится к твоей локальной модели.</p>
+          <div class="suggestions">
+            <button data-prompt="Помоги мне составить план нового проекта">✧ План проекта</button>
+            <button data-prompt="Объясни сложную тему простыми словами">⌘ Объяснить тему</button>
+            <button data-prompt="Напиши пример кода на Python">⟨/⟩ Написать код</button>
+          </div>
+        </div>
+      </section>
+      <form id="chatForm" class="composer">
+        <textarea id="prompt" rows="1" placeholder="Напиши сообщение ASTRA..." autocomplete="off"></textarea>
+        <div class="composer-bottom"><span>Enter — отправить · Shift + Enter — новая строка</span><button id="sendButton" type="submit" aria-label="Отправить">↑</button></div>
+      </form>
+      <footer>ASTRA может ошибаться. Проверяй важную информацию.</footer>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
